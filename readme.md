@@ -46,5 +46,3 @@ El formato de commit usado en este repositorio es `pu DDMM`, donde `DDMM` es el 
 git push
 npm run deploy
 ```
-
-La skill [`commit-push-deploy`](.github/skills/commit-push-deploy/SKILL.md) contiene el flujo completo y sus comprobaciones previas.
