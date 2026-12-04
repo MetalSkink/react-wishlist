@@ -52,13 +52,7 @@ export const productos = [
     img: 'https://m.media-amazon.com/images/I/71QNSGNbNOL._AC_SL1500_.jpg',
     buyLink: 'https://www.amazon.com.mx/SCUF-Elite-Thumbsticks-Xbox-4-Pack/dp/B0DJ9L2XHR/ref=sr_1_6?crid=2OEE70JJV49E8&dib=eyJ2IjoiMSJ9._lKAsgAiKR2ZoYVXlNmKE_GIHuPf4qu6lx65QxCchnYDsezLP83ymHSC0nFCDLvmXREkNKAM1xDcHU-0wJQX1QtAX-RVWOjwq9bHE3yRW644YrltmmSoeWjSt0l61o813h1zklaEpOXHaAAvvC_CL85A7WQAIoSb-Y6RnYfO7zAXRXO424idRsYpR3P2yjaFGOYgyj6q_XdGbF9wt0LbVRHX3bJEhkAznQ9DCqd-spPDUm3RLhRcvtdCSJgsHPRbAh5_LwWEi8fpi9deERzUPCdS9IaaoOyCbJIhn-rI38c.-BzCqpd95bQngfyZA6q9QnoF2FsZjSVqUZwbGf46M6s&dib_tag=se&keywords=scuf+xbox+elite+series+2&qid=1793642510&sprefix=scuf+elite+%2Caps%2C217&sr=8-6&ufe=app_do%3Aamzn1.fos.06fa9770-d92c-4c52-90c1-2e1c2a45e1df',
     note: ''
-  },
-  {
-    nombre: 'Marvel Set Legends Series X-Men Kitty Pryde & Colossus',
-    img: 'https://m.media-amazon.com/images/I/71c3zvAVpnL._AC_SL1500_.jpg',
-    buyLink: 'https://www.amazon.com.mx/Marvel-Colossus-coleccionables-inspiradas-Astonishing/dp/B0FHGTS3R8/ref=sr_1_6?crid=1B9RWZTIOS9F5&dib=eyJ2IjoiMSJ9.onnwQHP9nLR8O7q6gJ_aX2vhdSe0Pb0qqO1k0T3oBqrlY9qmJiIXYC7nu7u0A8HrTD5AhWmuUGOUWx2_ZExxDZJbI4991Gn7Q-ZC_T0vnahr6cuhSzhJnyUuZwzF4I8t2KF3VBRkpi1PIKrgF3GTgK0-MHyAwTGmnXxjFb_VzLtX1UzhUtz_h69Rax5AGbpLohsBT7beVa0YBuGkSgJfAPzxjJ_WZy6k2_G-svpvRGTNs7zmWsikPAe9u_FrGvSd0cKYTUkKQ1C1fPB8U7ei7C9C3TZEuOaZo5ooyOld9s0.fAPV7ZXujQ5cBTVlNYlTrRcYb6jnPzyj9ooOEt2lm6k&dib_tag=se&keywords=marvel+legends+colossus&qid=1794291543&sprefix=marvel+legends+col%2Caps%2C207&sr=8-6&ufe=app_do%3Aamzn1.fos.06fa9770-d92c-4c52-90c1-2e1c2a45e1df',
-    note: ''
-  },
+  }
   // {
   //   nombre: 'Peluche de 12 Pulgadas Gengar',
   //   img: 'https://m.media-amazon.com/images/I/91qjVbNxcRL._AC_SL1500_.jpg',
