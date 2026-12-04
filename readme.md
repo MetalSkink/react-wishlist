@@ -49,6 +49,6 @@ git push origin HEAD
 npm run deploy
 ```
 
-`npm run deploy` ejecuta la compilacion previa y `deploy.sh` publica `dist` en la rama `gh-pages` de `MetalSkink/react-wishlist`. El script actualiza esa rama con `git push -f`; verifica que el remoto y el destino sigan siendo los esperados antes de desplegar. No ejecutes el despliegue si no tienes autorizacion para actualizar esa rama.
+`npm run deploy` ejecuta la compilacion previa y usa el paquete `gh-pages` para publicar `dist` en la rama `gh-pages` del remoto `origin` (actualmente `MetalSkink/react-wishlist`). El paquete actualiza esa rama mediante force push. Verifica que el remoto y el destino sigan siendo los esperados antes de desplegar; no ejecutes el despliegue si no tienes autorizacion para actualizar esa rama. `deploy.sh` es un script independiente y no lo ejecuta este comando.
 
 La skill reutilizable con el procedimiento detallado esta en `.github/skills/commit-push-deploy/SKILL.md`.
